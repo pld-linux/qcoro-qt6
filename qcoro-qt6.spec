@@ -5,12 +5,12 @@
 %define		kfname	qcoro
 Summary:	QCoro - Coroutines for Qt5 and Qt6
 Name:		qcoro-qt6
-Version:	0.10.0
+Version:	0.13.0
 Release:	1
 License:	MIT
 Group:		X11/Libraries
 Source0:	https://github.com/danvratil/qcoro/archive/refs/tags/v%{version}.tar.gz
-# Source0-md5:	2af4e86cd77493cd41ba5ffcac33d5f4
+# Source0-md5:	1cc2b522b90d8d0842523f751e75c99b
 URL:		https://qt-widgets.github.io/qcoro-Coroutines-for-Qt/
 BuildRequires:	Qt6Concurrent-devel
 BuildRequires:	Qt6Core-devel
